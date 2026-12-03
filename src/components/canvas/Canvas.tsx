@@ -38,7 +38,7 @@ export function Canvas() {
   return (
     <main
       aria-label="Canvas"
-      className="canvas-bg relative min-h-0 cursor-grab touch-none overflow-hidden"
+      className="canvas-bg relative h-full min-h-0 cursor-grab touch-none overflow-hidden"
       onPointerDown={(e) => down(e)} onPointerMove={move} onPointerUp={up} onPointerCancel={up}
     >
       {!project.panels.length && (

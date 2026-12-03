@@ -19,7 +19,7 @@ export default function Studio() {
   const tab = useStudio((s) => s.tab);
 
   return (
-    <div className="grid h-dvh grid-rows-[auto_minmax(0,45fr)_auto_minmax(0,55fr)] md:grid-cols-[240px_minmax(0,1fr)_300px] md:grid-rows-[auto_minmax(0,1fr)]">
+    <div className="grid h-dvh grid-cols-[minmax(0,1fr)] grid-rows-[auto_minmax(0,45fr)_auto_minmax(0,55fr)] md:grid-cols-[240px_minmax(0,1fr)_300px] md:grid-rows-[auto_minmax(0,1fr)]">
       <div className="md:col-span-3"><Toolbar /></div>
       <div className="min-h-0 md:order-2 md:col-start-2 md:row-start-2"><Canvas /></div>
       <div className="md:hidden"><TabBar /></div>
